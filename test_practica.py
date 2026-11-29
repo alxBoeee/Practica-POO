@@ -25,6 +25,12 @@ class MedicionAguaTests(unittest.TestCase):
         for parametro in ("pH", "temperatura", "oxígeno", "turbidez"):
             self.assertIn(parametro, mensaje)
 
+    def test_rechaza_oxigeno_no_finito(self):
+        for oxigeno in (float("nan"), float("inf")):
+            with self.subTest(oxigeno=oxigeno):
+                with self.assertRaises(ValorFueraDeRango):
+                    MedicionAgua("20/11/2026", 22, 7.2, oxigeno, 4)
+
     def test_actualizacion_quimica_invalida_no_modifica_parcialmente(self):
         medicion = self.crear_medicion()
 
