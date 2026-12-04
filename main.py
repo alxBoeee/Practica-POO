@@ -1,3 +1,8 @@
+#Instituto Politecnico Nacional
+#Escuela Superior de Computo
+#3BM2
+#Recillas Palacios Raul
+#Cruz Hernandez Alejandro
 from cuerpo_agua import Laguna
 from evaluadores import SistemaEvaluacion
 from excepciones import ErrorRegistro, ValorFueraDeRango

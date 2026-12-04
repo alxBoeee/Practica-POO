@@ -1,3 +1,8 @@
+#Instituto Politecnico Nacional
+#Escuela Superior de Computo
+#3BM2
+#Recillas Palacios Raul
+#Cruz Hernandez Alejandro
 class ErrorMedicion(Exception):
     """Error base relacionado con las mediciones."""
 

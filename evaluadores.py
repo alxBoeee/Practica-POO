@@ -1,3 +1,8 @@
+#Instituto Politecnico Nacional
+#Escuela Superior de Computo
+#3BM2
+#Recillas Palacios Raul
+#Cruz Hernandez Alejandro
 class EvaluadorFisico:
     def evaluar_temperatura(self, temperatura):
         return "Temperatura aceptable." if 0 <= temperatura <= 35 else "Temperatura fuera de rango."
